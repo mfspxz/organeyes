@@ -1,0 +1,102 @@
+{
+ "dispatched": [
+  "organeyes-a-01-baseline-git-status",
+  "organeyes-a-02-toolchain-verify",
+  "organeyes-a-03-manifest-inspect",
+  "organeyes-a-04-rfc-seed-verify",
+  "organeyes-a-05-brief-lint-contract",
+  "organeyes-a-06-receipt-signer-args",
+  "organeyes-a-07-wave-done-verify",
+  "organeyes-a-08-finding-chain-format",
+  "organeyes-a-09-seed-schema-doc",
+  "organeyes-a-10-node-id-type",
+  "organeyes-a-11-edge-id-type",
+  "organeyes-a-12-layer-enum",
+  "organeyes-a-13-confidence-levels",
+  "organeyes-a-14-relationship-vocab",
+  "organeyes-a-15-source-schema",
+  "organeyes-a-16-error-conventions",
+  "organeyes-a-17-freeze-interfaces",
+  "organeyes-a-18-known-answer-fixture",
+  "organeyes-a-19-malformed-fixture",
+  "organeyes-a-20-wo-manifest",
+  "organeyes-b-01-node-type",
+  "organeyes-b-02-edge-type",
+  "organeyes-b-03-source-ref-type",
+  "organeyes-b-04-confidence-type",
+  "organeyes-b-05-layer-parser",
+  "organeyes-b-06-relationship-parser",
+  "organeyes-b-07-node-jsonl-parser",
+  "organeyes-d-16-exit-code-contract",
+  "organeyes-f-01-ledger-format-spec",
+  "organeyes-f-02-finding-record",
+  "organeyes-g-01-groq-integration-inspect",
+  "organeyes-g-02-groq-credentials-inspect",
+  "organeyes-g-03-groq-models-list",
+  "organeyes-g-04-groq-model-select",
+  "organeyes-g-05-model-selection-evidence",
+  "organeyes-g-06-hypothesis-trait",
+  "organeyes-g-07-brief-trait",
+  "organeyes-h-07-schema-docs",
+  "organeyes-h-15-adversarial-fixtures",
+  "organeyes-h-16-receipt-signature-verify"
+ ],
+ "waves": {
+  "organeyes-w1a": [
+   "organeyes-a-01-baseline-git-status",
+   "organeyes-a-05-brief-lint-contract",
+   "organeyes-a-06-receipt-signer-args",
+   "organeyes-a-07-wave-done-verify",
+   "organeyes-a-08-finding-chain-format"
+  ],
+  "organeyes-w2": [
+   "organeyes-a-02-toolchain-verify",
+   "organeyes-a-04-rfc-seed-verify",
+   "organeyes-f-01-ledger-format-spec",
+   "organeyes-g-01-groq-integration-inspect",
+   "organeyes-h-16-receipt-signature-verify"
+  ],
+  "organeyes-w3": [
+   "organeyes-a-03-manifest-inspect",
+   "organeyes-a-09-seed-schema-doc",
+   "organeyes-g-02-groq-credentials-inspect"
+  ],
+  "organeyes-w4": [
+   "organeyes-a-10-node-id-type",
+   "organeyes-a-12-layer-enum",
+   "organeyes-a-13-confidence-levels",
+   "organeyes-a-14-relationship-vocab",
+   "organeyes-a-15-source-schema",
+   "organeyes-a-16-error-conventions",
+   "organeyes-g-03-groq-models-list"
+  ],
+  "organeyes-w5": [
+   "organeyes-a-11-edge-id-type",
+   "organeyes-a-19-malformed-fixture",
+   "organeyes-d-16-exit-code-contract",
+   "organeyes-g-04-groq-model-select",
+   "organeyes-h-07-schema-docs"
+  ],
+  "organeyes-w7": [
+   "organeyes-a-17-freeze-interfaces",
+   "organeyes-a-18-known-answer-fixture",
+   "organeyes-g-05-model-selection-evidence",
+   "organeyes-h-15-adversarial-fixtures"
+  ],
+  "organeyes-w9": [
+   "organeyes-a-20-wo-manifest",
+   "organeyes-b-01-node-type",
+   "organeyes-b-02-edge-type",
+   "organeyes-b-03-source-ref-type",
+   "organeyes-b-04-confidence-type",
+   "organeyes-b-05-layer-parser"
+  ],
+  "organeyes-w10": [
+   "organeyes-b-06-relationship-parser",
+   "organeyes-b-07-node-jsonl-parser",
+   "organeyes-f-02-finding-record",
+   "organeyes-g-06-hypothesis-trait",
+   "organeyes-g-07-brief-trait"
+  ]
+ }
+}

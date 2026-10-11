@@ -1,0 +1,1380 @@
+{
+ "orders": [
+  {
+   "id": "A-01",
+   "stream": "A",
+   "title": "Record baseline Git status and preserve pre-existing changes",
+   "file": "A/01-baseline-git-status.md",
+   "prereqs": []
+  },
+  {
+   "id": "A-02",
+   "stream": "A",
+   "title": "Verify Rust toolchain and Cargo version",
+   "file": "A/02-toolchain-verify.md",
+   "prereqs": []
+  },
+  {
+   "id": "A-03",
+   "stream": "A",
+   "title": "Inspect current Cargo manifest and dependency graph",
+   "file": "A/03-manifest-inspect.md",
+   "prereqs": [
+    "A-02"
+   ]
+  },
+  {
+   "id": "A-04",
+   "stream": "A",
+   "title": "Verify all referenced RFC and seed files exist",
+   "file": "A/04-rfc-seed-verify.md",
+   "prereqs": []
+  },
+  {
+   "id": "A-05",
+   "stream": "A",
+   "title": "Inspect full-send brief-lint input contract",
+   "file": "A/05-brief-lint-contract.md",
+   "prereqs": []
+  },
+  {
+   "id": "A-06",
+   "stream": "A",
+   "title": "Inspect canonical receipt signer arguments",
+   "file": "A/06-receipt-signer-args.md",
+   "prereqs": []
+  },
+  {
+   "id": "A-07",
+   "stream": "A",
+   "title": "Inspect wave-done receipt verification behavior",
+   "file": "A/07-wave-done-verify.md",
+   "prereqs": []
+  },
+  {
+   "id": "A-08",
+   "stream": "A",
+   "title": "Read existing finding-chain format from ledger",
+   "file": "A/08-finding-chain-format.md",
+   "prereqs": []
+  },
+  {
+   "id": "A-09",
+   "stream": "A",
+   "title": "Document current seed JSONL schema",
+   "file": "A/09-seed-schema-doc.md",
+   "prereqs": [
+    "A-04"
+   ]
+  },
+  {
+   "id": "A-10",
+   "stream": "A",
+   "title": "Define stable node identifier type",
+   "file": "A/10-node-id-type.md",
+   "prereqs": []
+  },
+  {
+   "id": "A-11",
+   "stream": "A",
+   "title": "Define stable edge identifier type",
+   "file": "A/11-edge-id-type.md",
+   "prereqs": [
+    "A-10"
+   ]
+  },
+  {
+   "id": "A-12",
+   "stream": "A",
+   "title": "Define four-layer enum and serialization",
+   "file": "A/12-layer-enum.md",
+   "prereqs": [
+    "A-10"
+   ]
+  },
+  {
+   "id": "A-13",
+   "stream": "A",
+   "title": "Define six confidence levels and ordering",
+   "file": "A/13-confidence-levels.md",
+   "prereqs": []
+  },
+  {
+   "id": "A-14",
+   "stream": "A",
+   "title": "Define controlled relationship vocabulary",
+   "file": "A/14-relationship-vocab.md",
+   "prereqs": [
+    "A-10"
+   ]
+  },
+  {
+   "id": "A-15",
+   "stream": "A",
+   "title": "Define source attribution schema",
+   "file": "A/15-source-schema.md",
+   "prereqs": [
+    "A-10"
+   ]
+  },
+  {
+   "id": "A-16",
+   "stream": "A",
+   "title": "Define error and diagnostic conventions",
+   "file": "A/16-error-conventions.md",
+   "prereqs": []
+  },
+  {
+   "id": "A-17",
+   "stream": "A",
+   "title": "Freeze shared module interfaces",
+   "file": "A/17-freeze-interfaces.md",
+   "prereqs": [
+    "A-10",
+    "A-11",
+    "A-12",
+    "A-13",
+    "A-14",
+    "A-15",
+    "A-16"
+   ]
+  },
+  {
+   "id": "A-18",
+   "stream": "A",
+   "title": "Create known-answer graph fixture",
+   "file": "A/18-known-answer-fixture.md",
+   "prereqs": [
+    "A-17"
+   ]
+  },
+  {
+   "id": "A-19",
+   "stream": "A",
+   "title": "Create malformed-input fixture",
+   "file": "A/19-malformed-fixture.md",
+   "prereqs": [
+    "A-17"
+   ]
+  },
+  {
+   "id": "A-20",
+   "stream": "A",
+   "title": "Create micro-work-order manifest and dependency DAG",
+   "file": "A/20-wo-manifest.md",
+   "prereqs": [
+    "A-18",
+    "A-19"
+   ]
+  },
+  {
+   "id": "B-01",
+   "stream": "B",
+   "title": "Implement node type",
+   "file": "B/01-node-type.md",
+   "prereqs": [
+    "A-17"
+   ]
+  },
+  {
+   "id": "B-02",
+   "stream": "B",
+   "title": "Implement edge type",
+   "file": "B/02-edge-type.md",
+   "prereqs": [
+    "B-01"
+   ]
+  },
+  {
+   "id": "B-03",
+   "stream": "B",
+   "title": "Implement source reference type",
+   "file": "B/03-source-ref-type.md",
+   "prereqs": [
+    "B-01"
+   ]
+  },
+  {
+   "id": "B-04",
+   "stream": "B",
+   "title": "Implement confidence type",
+   "file": "B/04-confidence-type.md",
+   "prereqs": [
+    "B-01"
+   ]
+  },
+  {
+   "id": "B-05",
+   "stream": "B",
+   "title": "Implement layer parser",
+   "file": "B/05-layer-parser.md",
+   "prereqs": [
+    "B-04"
+   ]
+  },
+  {
+   "id": "B-06",
+   "stream": "B",
+   "title": "Implement relationship parser",
+   "file": "B/06-relationship-parser.md",
+   "prereqs": [
+    "B-02"
+   ]
+  },
+  {
+   "id": "B-07",
+   "stream": "B",
+   "title": "Implement node JSONL parser",
+   "file": "B/07-node-jsonl-parser.md",
+   "prereqs": [
+    "B-01",
+    "B-05"
+   ]
+  },
+  {
+   "id": "B-08",
+   "stream": "B",
+   "title": "Implement edge JSONL parser",
+   "file": "B/08-edge-jsonl-parser.md",
+   "prereqs": [
+    "B-02",
+    "B-03",
+    "B-06"
+   ]
+  },
+  {
+   "id": "B-09",
+   "stream": "B",
+   "title": "Attach line numbers to parsing errors",
+   "file": "B/09-line-number-errors.md",
+   "prereqs": [
+    "B-07",
+    "B-08"
+   ]
+  },
+  {
+   "id": "B-10",
+   "stream": "B",
+   "title": "Reject duplicate node IDs",
+   "file": "B/10-reject-dup-nodes.md",
+   "prereqs": [
+    "B-07"
+   ]
+  },
+  {
+   "id": "B-11",
+   "stream": "B",
+   "title": "Reject duplicate edge IDs",
+   "file": "B/11-reject-dup-edges.md",
+   "prereqs": [
+    "B-08"
+   ]
+  },
+  {
+   "id": "B-12",
+   "stream": "B",
+   "title": "Reject missing endpoint references",
+   "file": "B/12-reject-dangling-endpoints.md",
+   "prereqs": [
+    "B-08"
+   ]
+  },
+  {
+   "id": "B-13",
+   "stream": "B",
+   "title": "Reject invalid confidence values",
+   "file": "B/13-reject-bad-confidence.md",
+   "prereqs": [
+    "B-07",
+    "B-04"
+   ]
+  },
+  {
+   "id": "B-14",
+   "stream": "B",
+   "title": "Reject missing required sources",
+   "file": "B/14-reject-missing-sources.md",
+   "prereqs": [
+    "B-08",
+    "B-03"
+   ]
+  },
+  {
+   "id": "B-15",
+   "stream": "B",
+   "title": "Define self-edge behavior",
+   "file": "B/15-self-edge-behavior.md",
+   "prereqs": [
+    "B-02"
+   ]
+  },
+  {
+   "id": "B-16",
+   "stream": "B",
+   "title": "Define duplicate relationship behavior",
+   "file": "B/16-dup-relationship-behavior.md",
+   "prereqs": [
+    "B-02"
+   ]
+  },
+  {
+   "id": "B-17",
+   "stream": "B",
+   "title": "Test empty graph ingestion",
+   "file": "B/17-empty-graph-test.md",
+   "prereqs": [
+    "B-07",
+    "B-08"
+   ]
+  },
+  {
+   "id": "B-18",
+   "stream": "B",
+   "title": "Test Unicode and escaped strings",
+   "file": "B/18-unicode-test.md",
+   "prereqs": [
+    "B-07",
+    "B-08"
+   ]
+  },
+  {
+   "id": "B-19",
+   "stream": "B",
+   "title": "Test deterministic serialization",
+   "file": "B/19-deterministic-serialization.md",
+   "prereqs": [
+    "B-01",
+    "B-02"
+   ]
+  },
+  {
+   "id": "B-20",
+   "stream": "B",
+   "title": "Load the agency graph into an isolated fixture copy",
+   "file": "B/20-agency-graph-fixture.md",
+   "prereqs": [
+    "B-07",
+    "B-08",
+    "A-18"
+   ]
+  },
+  {
+   "id": "C-01",
+   "stream": "C",
+   "title": "Build stable adjacency index",
+   "file": "C/01-adjacency-index.md",
+   "prereqs": [
+    "B-20"
+   ]
+  },
+  {
+   "id": "C-02",
+   "stream": "C",
+   "title": "Define directed graph traversal semantics",
+   "file": "C/02-traversal-semantics.md",
+   "prereqs": [
+    "C-01"
+   ]
+  },
+  {
+   "id": "C-03",
+   "stream": "C",
+   "title": "Implement breadth-first reachability",
+   "file": "C/03-bfs-reachability.md",
+   "prereqs": [
+    "C-02"
+   ]
+  },
+  {
+   "id": "C-04",
+   "stream": "C",
+   "title": "Implement shortest directed path",
+   "file": "C/04-shortest-path.md",
+   "prereqs": [
+    "C-03"
+   ]
+  },
+  {
+   "id": "C-05",
+   "stream": "C",
+   "title": "Test unreachable destinations",
+   "file": "C/05-unreachable-test.md",
+   "prereqs": [
+    "C-04"
+   ]
+  },
+  {
+   "id": "C-06",
+   "stream": "C",
+   "title": "Test equal-length path tie-breaking",
+   "file": "C/06-tie-breaking-test.md",
+   "prereqs": [
+    "C-04"
+   ]
+  },
+  {
+   "id": "C-07",
+   "stream": "C",
+   "title": "Implement relationship neighborhoods",
+   "file": "C/07-neighborhoods.md",
+   "prereqs": [
+    "C-01"
+   ]
+  },
+  {
+   "id": "C-08",
+   "stream": "C",
+   "title": "Implement directed betweenness centrality",
+   "file": "C/08-betweenness.md",
+   "prereqs": [
+    "C-04"
+   ]
+  },
+  {
+   "id": "C-09",
+   "stream": "C",
+   "title": "Define centrality normalization",
+   "file": "C/09-centrality-normalization.md",
+   "prereqs": [
+    "C-08"
+   ]
+  },
+  {
+   "id": "C-10",
+   "stream": "C",
+   "title": "Test known centrality values",
+   "file": "C/10-centrality-known-values.md",
+   "prereqs": [
+    "C-08",
+    "A-18"
+   ]
+  },
+  {
+   "id": "C-11",
+   "stream": "C",
+   "title": "Implement articulation-point projection",
+   "file": "C/11-articulation-projection.md",
+   "prereqs": [
+    "C-01"
+   ]
+  },
+  {
+   "id": "C-12",
+   "stream": "C",
+   "title": "Document directed-to-undirected projection",
+   "file": "C/12-projection-doc.md",
+   "prereqs": [
+    "C-11"
+   ]
+  },
+  {
+   "id": "C-13",
+   "stream": "C",
+   "title": "Test disconnected components",
+   "file": "C/13-disconnected-test.md",
+   "prereqs": [
+    "C-03"
+   ]
+  },
+  {
+   "id": "C-14",
+   "stream": "C",
+   "title": "Test isolated vertices",
+   "file": "C/14-isolated-test.md",
+   "prereqs": [
+    "C-01"
+   ]
+  },
+  {
+   "id": "C-15",
+   "stream": "C",
+   "title": "Test high-degree hubs",
+   "file": "C/15-hub-test.md",
+   "prereqs": [
+    "C-08"
+   ]
+  },
+  {
+   "id": "C-16",
+   "stream": "C",
+   "title": "Implement per-layer failure analysis",
+   "file": "C/16-per-layer-failure.md",
+   "prereqs": [
+    "C-04",
+    "C-07"
+   ]
+  },
+  {
+   "id": "C-17",
+   "stream": "C",
+   "title": "Implement leverage-chain traversal",
+   "file": "C/17-leverage-chains.md",
+   "prereqs": [
+    "C-08",
+    "C-07"
+   ]
+  },
+  {
+   "id": "C-18",
+   "stream": "C",
+   "title": "Implement blast-radius queries",
+   "file": "C/18-blast-radius.md",
+   "prereqs": [
+    "C-04"
+   ]
+  },
+  {
+   "id": "C-19",
+   "stream": "C",
+   "title": "Benchmark the seeded graph",
+   "file": "C/19-benchmark.md",
+   "prereqs": [
+    "B-20"
+   ]
+  },
+  {
+   "id": "C-20",
+   "stream": "C",
+   "title": "Verify three analytics outputs independently",
+   "file": "C/20-independent-verify.md",
+   "prereqs": [
+    "C-10"
+   ]
+  },
+  {
+   "id": "D-01",
+   "stream": "D",
+   "title": "Implement CLI root and help",
+   "file": "D/01-cli-root.md",
+   "prereqs": [
+    "A-17"
+   ]
+  },
+  {
+   "id": "D-02",
+   "stream": "D",
+   "title": "Implement ingest command",
+   "file": "D/02-ingest-cmd.md",
+   "prereqs": [
+    "B-20"
+   ]
+  },
+  {
+   "id": "D-03",
+   "stream": "D",
+   "title": "Implement query command",
+   "file": "D/03-query-cmd.md",
+   "prereqs": [
+    "C-07"
+   ]
+  },
+  {
+   "id": "D-04",
+   "stream": "D",
+   "title": "Implement layers command",
+   "file": "D/04-layers-cmd.md",
+   "prereqs": [
+    "B-20"
+   ]
+  },
+  {
+   "id": "D-05",
+   "stream": "D",
+   "title": "Implement leverage command",
+   "file": "D/05-leverage-cmd.md",
+   "prereqs": [
+    "C-17"
+   ]
+  },
+  {
+   "id": "D-06",
+   "stream": "D",
+   "title": "Implement friction command",
+   "file": "D/06-friction-cmd.md",
+   "prereqs": [
+    "C-11",
+    "C-16"
+   ]
+  },
+  {
+   "id": "D-07",
+   "stream": "D",
+   "title": "Implement path command",
+   "file": "D/07-path-cmd.md",
+   "prereqs": [
+    "C-04"
+   ]
+  },
+  {
+   "id": "D-08",
+   "stream": "D",
+   "title": "Implement gaps command",
+   "file": "D/08-gaps-cmd.md",
+   "prereqs": [
+    "B-14"
+   ]
+  },
+  {
+   "id": "D-09",
+   "stream": "D",
+   "title": "Implement chains command",
+   "file": "D/09-chains-cmd.md",
+   "prereqs": [
+    "C-17"
+   ]
+  },
+  {
+   "id": "D-10",
+   "stream": "D",
+   "title": "Implement board command interface",
+   "file": "D/10-board-cmd-iface.md",
+   "prereqs": [
+    "B-20"
+   ]
+  },
+  {
+   "id": "D-11",
+   "stream": "D",
+   "title": "Implement brief command interface",
+   "file": "D/11-brief-cmd-iface.md",
+   "prereqs": [
+    "A-05"
+   ]
+  },
+  {
+   "id": "D-12",
+   "stream": "D",
+   "title": "Implement log command interface",
+   "file": "D/12-log-cmd-iface.md",
+   "prereqs": [
+    "F-06"
+   ]
+  },
+  {
+   "id": "D-13",
+   "stream": "D",
+   "title": "Implement log verification command",
+   "file": "D/13-log-verify-cmd.md",
+   "prereqs": [
+    "F-07"
+   ]
+  },
+  {
+   "id": "D-14",
+   "stream": "D",
+   "title": "Define JSONL output schema",
+   "file": "D/14-jsonl-output-schema.md",
+   "prereqs": [
+    "A-09"
+   ]
+  },
+  {
+   "id": "D-15",
+   "stream": "D",
+   "title": "Implement pretty-output option",
+   "file": "D/15-pretty-output.md",
+   "prereqs": [
+    "D-01"
+   ]
+  },
+  {
+   "id": "D-16",
+   "stream": "D",
+   "title": "Define exit-code contract",
+   "file": "D/16-exit-code-contract.md",
+   "prereqs": [
+    "D-01"
+   ]
+  },
+  {
+   "id": "D-17",
+   "stream": "D",
+   "title": "Add golden-output tests",
+   "file": "D/17-golden-output-tests.md",
+   "prereqs": [
+    "D-02"
+   ]
+  },
+  {
+   "id": "D-18",
+   "stream": "D",
+   "title": "Test ambiguous entity names",
+   "file": "D/18-ambiguous-names-test.md",
+   "prereqs": [
+    "D-03"
+   ]
+  },
+  {
+   "id": "D-19",
+   "stream": "D",
+   "title": "Reconcile the expected 14-edge gap count",
+   "file": "D/19-gap-count-reconcile.md",
+   "prereqs": [
+    "D-08",
+    "B-20"
+   ]
+  },
+  {
+   "id": "D-20",
+   "stream": "D",
+   "title": "Verify competitor-to-product path against sourced edges",
+   "file": "D/20-competitor-path-verify.md",
+   "prereqs": [
+    "D-07",
+    "B-20"
+   ]
+  },
+  {
+   "id": "E-01",
+   "stream": "E",
+   "title": "Define graph-to-board serialization",
+   "file": "E/01-board-serialization.md",
+   "prereqs": [
+    "D-10"
+   ]
+  },
+  {
+   "id": "E-02",
+   "stream": "E",
+   "title": "Embed graph data safely",
+   "file": "E/02-embed-safely.md",
+   "prereqs": [
+    "E-01"
+   ]
+  },
+  {
+   "id": "E-03",
+   "stream": "E",
+   "title": "Implement layer color mapping",
+   "file": "E/03-layer-colors.md",
+   "prereqs": [
+    "E-01",
+    "A-12"
+   ]
+  },
+  {
+   "id": "E-04",
+   "stream": "E",
+   "title": "Render graph nodes",
+   "file": "E/04-render-nodes.md",
+   "prereqs": [
+    "E-02"
+   ]
+  },
+  {
+   "id": "E-05",
+   "stream": "E",
+   "title": "Render labeled relationships",
+   "file": "E/05-render-relationships.md",
+   "prereqs": [
+    "E-04"
+   ]
+  },
+  {
+   "id": "E-06",
+   "stream": "E",
+   "title": "Implement pan and zoom",
+   "file": "E/06-pan-zoom.md",
+   "prereqs": [
+    "E-04"
+   ]
+  },
+  {
+   "id": "E-07",
+   "stream": "E",
+   "title": "Implement node selection",
+   "file": "E/07-node-selection.md",
+   "prereqs": [
+    "E-04"
+   ]
+  },
+  {
+   "id": "E-08",
+   "stream": "E",
+   "title": "Implement relationship inspection",
+   "file": "E/08-relationship-inspection.md",
+   "prereqs": [
+    "E-05",
+    "E-07"
+   ]
+  },
+  {
+   "id": "E-09",
+   "stream": "E",
+   "title": "Implement entity search",
+   "file": "E/09-entity-search.md",
+   "prereqs": [
+    "E-04"
+   ]
+  },
+  {
+   "id": "E-10",
+   "stream": "E",
+   "title": "Implement layer filters",
+   "file": "E/10-layer-filters.md",
+   "prereqs": [
+    "E-04",
+    "E-03"
+   ]
+  },
+  {
+   "id": "E-11",
+   "stream": "E",
+   "title": "Display provenance and confidence",
+   "file": "E/11-provenance-display.md",
+   "prereqs": [
+    "E-04",
+    "B-03"
+   ]
+  },
+  {
+   "id": "E-12",
+   "stream": "E",
+   "title": "Escape hostile labels and descriptions",
+   "file": "E/12-escape-hostile-labels.md",
+   "prereqs": [
+    "E-04"
+   ]
+  },
+  {
+   "id": "E-13",
+   "stream": "E",
+   "title": "Verify zero external asset references",
+   "file": "E/13-zero-external-assets.md",
+   "prereqs": [
+    "E-02"
+   ]
+  },
+  {
+   "id": "E-14",
+   "stream": "E",
+   "title": "Test empty and large-label graphs",
+   "file": "E/14-empty-large-test.md",
+   "prereqs": [
+    "E-04"
+   ]
+  },
+  {
+   "id": "E-15",
+   "stream": "E",
+   "title": "Verify all expected seeded nodes appear",
+   "file": "E/15-seeded-nodes-verify.md",
+   "prereqs": [
+    "E-04",
+    "B-20"
+   ]
+  },
+  {
+   "id": "E-16",
+   "stream": "E",
+   "title": "Run browser console and network checks where tooling exists",
+   "file": "E/16-console-network-checks.md",
+   "prereqs": [
+    "E-04"
+   ]
+  },
+  {
+   "id": "F-01",
+   "stream": "F",
+   "title": "Read and specify canonical ledger format",
+   "file": "F/01-ledger-format-spec.md",
+   "prereqs": [
+    "A-08"
+   ]
+  },
+  {
+   "id": "F-02",
+   "stream": "F",
+   "title": "Define finding record",
+   "file": "F/02-finding-record.md",
+   "prereqs": [
+    "F-01"
+   ]
+  },
+  {
+   "id": "F-03",
+   "stream": "F",
+   "title": "Implement canonical serialization",
+   "file": "F/03-canonical-serialization.md",
+   "prereqs": [
+    "F-02"
+   ]
+  },
+  {
+   "id": "F-04",
+   "stream": "F",
+   "title": "Implement hash computation",
+   "file": "F/04-hash-computation.md",
+   "prereqs": [
+    "F-03"
+   ]
+  },
+  {
+   "id": "F-05",
+   "stream": "F",
+   "title": "Link each record to its predecessor",
+   "file": "F/05-prev-link.md",
+   "prereqs": [
+    "F-02"
+   ]
+  },
+  {
+   "id": "F-06",
+   "stream": "F",
+   "title": "Implement append operation",
+   "file": "F/06-append-op.md",
+   "prereqs": [
+    "F-03",
+    "F-04",
+    "F-05"
+   ]
+  },
+  {
+   "id": "F-07",
+   "stream": "F",
+   "title": "Implement full-chain verification",
+   "file": "F/07-chain-verification.md",
+   "prereqs": [
+    "F-06"
+   ]
+  },
+  {
+   "id": "F-08",
+   "stream": "F",
+   "title": "Detect modified records",
+   "file": "F/08-detect-modified.md",
+   "prereqs": [
+    "F-07"
+   ]
+  },
+  {
+   "id": "F-09",
+   "stream": "F",
+   "title": "Detect missing records",
+   "file": "F/09-detect-missing.md",
+   "prereqs": [
+    "F-07"
+   ]
+  },
+  {
+   "id": "F-10",
+   "stream": "F",
+   "title": "Detect reordered records",
+   "file": "F/10-detect-reordered.md",
+   "prereqs": [
+    "F-07"
+   ]
+  },
+  {
+   "id": "F-11",
+   "stream": "F",
+   "title": "Test three-record valid chain",
+   "file": "F/11-three-record-test.md",
+   "prereqs": [
+    "F-06"
+   ]
+  },
+  {
+   "id": "F-12",
+   "stream": "F",
+   "title": "Test tampered temporary chain",
+   "file": "F/12-tampered-chain-test.md",
+   "prereqs": [
+    "F-07"
+   ]
+  },
+  {
+   "id": "F-13",
+   "stream": "F",
+   "title": "Test malformed record handling",
+   "file": "F/13-malformed-test.md",
+   "prereqs": [
+    "F-06"
+   ]
+  },
+  {
+   "id": "F-14",
+   "stream": "F",
+   "title": "Test concurrent append safety for the supported deployment model",
+   "file": "F/14-concurrent-append.md",
+   "prereqs": [
+    "F-06"
+   ]
+  },
+  {
+   "id": "F-15",
+   "stream": "F",
+   "title": "Document what a hash chain cannot prove",
+   "file": "F/15-chain-limits-doc.md",
+   "prereqs": [
+    "F-07"
+   ]
+  },
+  {
+   "id": "G-01",
+   "stream": "G",
+   "title": "Inspect installed Groq integration",
+   "file": "G/01-groq-integration-inspect.md",
+   "prereqs": []
+  },
+  {
+   "id": "G-02",
+   "stream": "G",
+   "title": "Inspect existing Groq credentials without printing them",
+   "file": "G/02-groq-credentials-inspect.md",
+   "prereqs": [
+    "G-01"
+   ]
+  },
+  {
+   "id": "G-03",
+   "stream": "G",
+   "title": "Retrieve currently available Groq model identifiers when authorized",
+   "file": "G/03-groq-models-list.md",
+   "prereqs": [
+    "G-02"
+   ]
+  },
+  {
+   "id": "G-04",
+   "stream": "G",
+   "title": "Select the strongest suitable available Groq model for coding and reasoning",
+   "file": "G/04-groq-model-select.md",
+   "prereqs": [
+    "G-03"
+   ]
+  },
+  {
+   "id": "G-05",
+   "stream": "G",
+   "title": "Record model selection evidence",
+   "file": "G/05-model-selection-evidence.md",
+   "prereqs": [
+    "G-04"
+   ]
+  },
+  {
+   "id": "G-06",
+   "stream": "G",
+   "title": "Define hypothesis-scoring trait",
+   "file": "G/06-hypothesis-trait.md",
+   "prereqs": [
+    "G-04"
+   ]
+  },
+  {
+   "id": "G-07",
+   "stream": "G",
+   "title": "Define brief-generation trait",
+   "file": "G/07-brief-trait.md",
+   "prereqs": [
+    "G-04"
+   ]
+  },
+  {
+   "id": "G-08",
+   "stream": "G",
+   "title": "Implement deterministic AI stub",
+   "file": "G/08-deterministic-stub.md",
+   "prereqs": [
+    "G-06",
+    "G-07"
+   ]
+  },
+  {
+   "id": "G-09",
+   "stream": "G",
+   "title": "Test stub with no credentials",
+   "file": "G/09-stub-no-creds-test.md",
+   "prereqs": [
+    "G-08"
+   ]
+  },
+  {
+   "id": "G-10",
+   "stream": "G",
+   "title": "Prove stub performs no network calls",
+   "file": "G/10-stub-no-network-proof.md",
+   "prereqs": [
+    "G-08"
+   ]
+  },
+  {
+   "id": "G-11",
+   "stream": "G",
+   "title": "Implement Groq-only provider adapter",
+   "file": "G/11-groq-adapter.md",
+   "prereqs": [
+    "G-04",
+    "G-08"
+   ]
+  },
+  {
+   "id": "G-12",
+   "stream": "G",
+   "title": "Validate response schemas",
+   "file": "G/12-response-schema-validation.md",
+   "prereqs": [
+    "G-11"
+   ]
+  },
+  {
+   "id": "G-13",
+   "stream": "G",
+   "title": "Bound request and response sizes",
+   "file": "G/13-size-bounds.md",
+   "prereqs": [
+    "G-11"
+   ]
+  },
+  {
+   "id": "G-14",
+   "stream": "G",
+   "title": "Implement timeout and rate-limit handling",
+   "file": "G/14-timeout-ratelimit.md",
+   "prereqs": [
+    "G-11"
+   ]
+  },
+  {
+   "id": "G-15",
+   "stream": "G",
+   "title": "Reject silent cross-provider fallback",
+   "file": "G/15-no-silent-fallback.md",
+   "prereqs": [
+    "G-11"
+   ]
+  },
+  {
+   "id": "G-16",
+   "stream": "G",
+   "title": "Treat graph text as untrusted model input",
+   "file": "G/16-untrusted-input.md",
+   "prereqs": [
+    "G-11"
+   ]
+  },
+  {
+   "id": "G-17",
+   "stream": "G",
+   "title": "Prevent model output from directly mutating authoritative facts",
+   "file": "G/17-no-fact-mutation.md",
+   "prereqs": [
+    "G-11",
+    "B-14"
+   ]
+  },
+  {
+   "id": "G-18",
+   "stream": "G",
+   "title": "Run real Groq smoke test if credentials and quota permit",
+   "file": "G/18-groq-smoke-test.md",
+   "prereqs": [
+    "G-02"
+   ]
+  },
+  {
+   "id": "G-19",
+   "stream": "G",
+   "title": "Record actual provider verification state",
+   "file": "G/19-provider-verification-state.md",
+   "prereqs": [
+    "G-05",
+    "G-18"
+   ]
+  },
+  {
+   "id": "H-01",
+   "stream": "H",
+   "title": "Implement sourced acceptance demo",
+   "file": "H/01-acceptance-demo.md",
+   "prereqs": [
+    "D-20"
+   ]
+  },
+  {
+   "id": "H-02",
+   "stream": "H",
+   "title": "Generate founder leverage-chain evidence where supported",
+   "file": "H/02-founder-chain-evidence.md",
+   "prereqs": [
+    "D-09"
+   ]
+  },
+  {
+   "id": "H-03",
+   "stream": "H",
+   "title": "Generate HUMAN-layer failure analysis",
+   "file": "H/03-human-spof-evidence.md",
+   "prereqs": [
+    "D-06"
+   ]
+  },
+  {
+   "id": "H-04",
+   "stream": "H",
+   "title": "Generate competitor path evidence or explicit absence",
+   "file": "H/04-competitor-path-evidence.md",
+   "prereqs": [
+    "D-20"
+   ]
+  },
+  {
+   "id": "H-05",
+   "stream": "H",
+   "title": "Generate board artifact",
+   "file": "H/05-board-artifact.md",
+   "prereqs": [
+    "E-16"
+   ]
+  },
+  {
+   "id": "H-06",
+   "stream": "H",
+   "title": "Write installation and CLI documentation",
+   "file": "H/06-install-docs.md",
+   "prereqs": [
+    "D-01"
+   ]
+  },
+  {
+   "id": "H-07",
+   "stream": "H",
+   "title": "Document schema and confidence semantics",
+   "file": "H/07-schema-docs.md",
+   "prereqs": [
+    "A-09",
+    "A-13"
+   ]
+  },
+  {
+   "id": "H-08",
+   "stream": "H",
+   "title": "Document Groq-only inference policy",
+   "file": "H/08-groq-policy-docs.md",
+   "prereqs": [
+    "G-19"
+   ]
+  },
+  {
+   "id": "H-09",
+   "stream": "H",
+   "title": "Document offline operation and security limitations",
+   "file": "H/09-offline-docs.md",
+   "prereqs": [
+    "F-15",
+    "G-10"
+   ]
+  },
+  {
+   "id": "H-10",
+   "stream": "H",
+   "title": "Run formatter",
+   "file": "H/10-run-formatter.md",
+   "prereqs": []
+  },
+  {
+   "id": "H-11",
+   "stream": "H",
+   "title": "Run complete test suite",
+   "file": "H/11-full-test-suite.md",
+   "prereqs": []
+  },
+  {
+   "id": "H-12",
+   "stream": "H",
+   "title": "Run release build",
+   "file": "H/12-release-build.md",
+   "prereqs": [
+    "H-11"
+   ]
+  },
+  {
+   "id": "H-13",
+   "stream": "H",
+   "title": "Run Clippy with warnings denied",
+   "file": "H/13-clippy-deny.md",
+   "prereqs": [
+    "H-12"
+   ]
+  },
+  {
+   "id": "H-14",
+   "stream": "H",
+   "title": "Run secret and dependency checks",
+   "file": "H/14-secret-dep-checks.md",
+   "prereqs": [
+    "H-12"
+   ]
+  },
+  {
+   "id": "H-15",
+   "stream": "H",
+   "title": "Run adversarial fixture suite",
+   "file": "H/15-adversarial-fixtures.md",
+   "prereqs": [
+    "A-19",
+    "H-11"
+   ]
+  },
+  {
+   "id": "H-16",
+   "stream": "H",
+   "title": "Verify lane receipt signatures",
+   "file": "H/16-receipt-signature-verify.md",
+   "prereqs": [
+    "A-06"
+   ]
+  },
+  {
+   "id": "H-17",
+   "stream": "H",
+   "title": "Re-run tests against integrated HEAD",
+   "file": "H/17-retest-integrated.md",
+   "prereqs": [
+    "H-12"
+   ]
+  },
+  {
+   "id": "H-18",
+   "stream": "H",
+   "title": "Review selective staging",
+   "file": "H/18-selective-staging-review.md",
+   "prereqs": [
+    "H-17"
+   ]
+  },
+  {
+   "id": "H-19",
+   "stream": "H",
+   "title": "Commit completed work",
+   "file": "H/19-commit-work.md",
+   "prereqs": [
+    "H-18",
+    "H-10",
+    "H-13",
+    "H-14",
+    "H-15"
+   ]
+  },
+  {
+   "id": "H-20",
+   "stream": "H",
+   "title": "Verify final Git status and commit history",
+   "file": "H/20-git-status-verify.md",
+   "prereqs": [
+    "H-19"
+   ]
+  },
+  {
+   "id": "H-21",
+   "stream": "H",
+   "title": "Produce evidence-backed completion report",
+   "file": "H/21-completion-report.md",
+   "prereqs": [
+    "H-20",
+    "H-16"
+   ]
+  }
+ ]
+}

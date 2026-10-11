@@ -1,0 +1,55 @@
+# malformed.jsonl — OrganEyes parser/CLI negative-test fixture (work order A-19).
+# Convention: lines starting with '#' are annotations, NOT records. A test harness
+# strips them before feeding records to the parser. Line numbers below count
+# physical lines INCLUDING '#' lines, per docs/contracts/errors.md (1-based,
+# every physical line keeps its number).
+# 10 distinct error classes. Each record is intentionally malformed; the EXPECT
+# line states the error code from docs/contracts/errors.md and the diagnostic
+# detail the parser must report. Nothing here is boardable.
+
+# CASE 1/10 dup-id (records on lines 9-10): two nodes share id 'org:acme'.
+# EXPECT E_DUP — duplicate id 'org:acme' (second occurrence rejects)
+{"id":"org:acme","layer":"jurisdictional","label":"Acme Corp","attrs":{}}
+{"id":"org:acme","layer":"jurisdictional","label":"Acme Corp (duplicate)","attrs":{}}
+
+# CASE 2/10 bad-confidence: edge attrs.confidence outside the six-level vocabulary
+# (confirmed/likely/plausible/argued/speculative/unverified). Mirrors the real seed
+# anomaly: 2 seed edges carry free-text notes in the confidence field.
+# EXPECT E_VOCAB — confidence 'very sure' not in controlled vocabulary
+{"from":"org:acme","to":"product:widget","rel":"offers","sources":[{"report_path":"fixtures/edge.md","claim_ref":"fixtures#E-001","retrieved_at":"2026-10-10"}],"attrs":{"source":"test","confidence":"very sure"}}
+
+# CASE 3/10 unknown-layer: layer value outside the closed four-variant enum
+# (human/technical/jurisdictional/market). Parser must NOT coerce or guess.
+# EXPECT E_VOCAB (unknown_layer) — layer 'social'
+{"id":"person:jane","layer":"social","label":"Jane Doe","attrs":{}}
+
+# CASE 4/10 missing-endpoint: edge record without the required 'to' field.
+# EXPECT E_SCHEMA — missing field 'to'
+{"from":"org:acme","rel":"offers","sources":[{"report_path":"fixtures/edge.md","claim_ref":"fixtures#E-001","retrieved_at":"2026-10-10"}],"attrs":{"source":"test","confidence":"likely"}}
+
+# CASE 5/10 bad-json: truncated line, not valid JSON at all.
+# EXPECT E_PARSE — line is not valid JSON
+{"id": "org:broken", "layer": "jurisdictional",
+
+# CASE 6/10 missing-id: node record without the required 'id' field.
+# EXPECT E_SCHEMA — missing field 'id'
+{"layer":"human","label":"No ID","attrs":{}}
+
+# CASE 7/10 dangling-ref: edge endpoint 'org:ghost' has no node record in the set.
+# (Requires node-set context: no line in this file defines id 'org:ghost'.)
+# EXPECT E_REF — dangling reference 'org:ghost'
+{"from":"org:acme","to":"org:ghost","rel":"owns","sources":[{"report_path":"fixtures/edge.md","claim_ref":"fixtures#E-001","retrieved_at":"2026-10-10"}],"attrs":{"source":"test","confidence":"confirmed"}}
+
+# CASE 8/10 bad-id-format: id violates the <kind>:<slug> ASCII grammar from
+# docs/contracts/ids.md (uppercase + raw space). Not valid as given, even though
+# canonicalization could map it elsewhere — the raw string is rejected.
+# EXPECT E_SCHEMA — invalid id 'Person:Acme Corp'
+{"id":"Person:Acme Corp","layer":"market","label":"Bad ID","attrs":{}}
+
+# CASE 9/10 null-layer: layer field present but null (non-string).
+# EXPECT E_SCHEMA (invalid_layer_type) — layer is null
+{"id":"person:bob","layer":null,"label":"Bob","attrs":{}}
+
+# CASE 10/10 missing-layer: node record without the 'layer' field.
+# EXPECT E_SCHEMA (missing_layer) — missing field 'layer'
+{"id":"person:alice","label":"Alice","attrs":{}}

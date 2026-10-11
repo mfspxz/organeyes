@@ -1,0 +1,347 @@
+# Git baseline — recorded 2026-10-10T19:41:33Z
+
+## git log (last 10)
+837861b 151 linted work-order briefs (workstreams A-H) + MANIFEST.md — generated from the decomposition
+33bb0f9 STALE (Zack's order 2026-10-10): agent-built work superseded — engineering owns the build; do not build on this
+796484f RFC-001: OrganEyes — full spec, dev-machine intake format, granulation G-01..G-07
+52cbcb3 OrganEyes: initial checkpoint — deterministic 95/5 org-mapping core (builder in progress)
+
+## git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   src/board.rs
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	docs/
+	gig-leads-graph.json
+	work-orders/A-01-git-baseline.md
+	work-orders/A-02-toolchain.md
+	work-orders/A-03-cargo-manifest.md
+	work-orders/A-04-rfc-seed-files.md
+	work-orders/A-05-brief-lint-contract.md
+	work-orders/A-06-receipt-signer-args.md
+	work-orders/A-07-wavedone-verify.md
+	work-orders/A-08-finding-chain-format.md
+	work-orders/A-09-seed-jsonl-schema.md
+	work-orders/A-10-node-id-type.md
+	work-orders/A-11-edge-id-type.md
+	work-orders/A-12-layer-enum.md
+	work-orders/A-13-confidence-levels.md
+	work-orders/A-14-relationship-vocab.md
+	work-orders/A-15-source-schema.md
+	work-orders/A-16-error-conventions.md
+	work-orders/A-17-freeze-interfaces.md
+	work-orders/A-18-known-answer-fixture.md
+	work-orders/A-19-malformed-fixture.md
+	work-orders/A-20-workorder-manifest.md
+	work-orders/B-01-node-type.md
+	work-orders/B-02-edge-type.md
+	work-orders/B-03-source-type.md
+	work-orders/B-04-confidence-type.md
+	work-orders/B-05-layer-parser.md
+	work-orders/B-06-relationship-parser.md
+	work-orders/B-07-node-jsonl-parser.md
+	work-orders/B-08-edge-jsonl-parser.md
+	work-orders/B-09-error-line-numbers.md
+	work-orders/B-10-dup-node-ids.md
+	work-orders/B-11-dup-edge-ids.md
+	work-orders/B-12-missing-endpoints.md
+	work-orders/B-13-invalid-confidence.md
+	work-orders/B-14-missing-sources.md
+	work-orders/B-15-self-edge.md
+	work-orders/B-16-dup-relationship.md
+	work-orders/B-17-empty-graph.md
+	work-orders/B-18-unicode-strings.md
+	work-orders/B-19-deterministic-serde.md
+	work-orders/B-20-agency-graph-load.md
+	work-orders/C-01-adjacency-index.md
+	work-orders/C-02-traversal-semantics.md
+	work-orders/C-03-bfs-reachability.md
+	work-orders/C-04-shortest-path.md
+	work-orders/C-05-unreachable.md
+	work-orders/C-06-path-tiebreak.md
+	work-orders/C-07-neighborhoods.md
+	work-orders/C-08-betweenness.md
+	work-orders/C-09-centrality-normalization.md
+	work-orders/C-10-known-centrality.md
+	work-orders/C-11-articulation-points.md
+	work-orders/C-12-projection-doc.md
+	work-orders/C-13-disconnected.md
+	work-orders/C-14-isolated-vertices.md
+	work-orders/C-15-hubs.md
+	work-orders/C-16-layer-failure.md
+	work-orders/C-17-leverage-chains.md
+	work-orders/C-18-blast-radius.md
+	work-orders/C-19-benchmark.md
+	work-orders/C-20-analytics-verify.md
+	work-orders/D-01-cli-root.md
+	work-orders/D-02-ingest-command.md
+	work-orders/D-03-query-command.md
+	work-orders/D-04-layers-command.md
+	work-orders/D-05-leverage-command.md
+	work-orders/D-06-friction-command.md
+	work-orders/D-07-path-command.md
+	work-orders/D-08-gaps-command.md
+	work-orders/D-09-chains-command.md
+	work-orders/D-10-board-command.md
+	work-orders/D-11-brief-command.md
+	work-orders/D-12-log-command.md
+	work-orders/D-13-logverify-command.md
+	work-orders/D-14-jsonl-output-schema.md
+	work-orders/D-15-pretty-output.md
+	work-orders/D-16-exit-codes.md
+	work-orders/D-17-golden-tests.md
+	work-orders/D-18-ambiguous-names.md
+	work-orders/D-19-gap-count-14.md
+	work-orders/D-20-competitor-path.md
+	work-orders/E-01-board-serialization.md
+	work-orders/E-02-embed-data.md
+	work-orders/E-03-layer-colors.md
+	work-orders/E-04-render-nodes.md
+	work-orders/E-05-render-edges.md
+	work-orders/E-06-pan-zoom.md
+	work-orders/E-07-node-select.md
+	work-orders/E-08-edge-inspect.md
+	work-orders/E-09-entity-search.md
+	work-orders/E-10-layer-filters.md
+	work-orders/E-11-provenance-display.md
+	work-orders/E-12-escape-hostile.md
+	work-orders/E-13-zero-external-assets.md
+	work-orders/E-14-empty-large-labels.md
+	work-orders/E-15-seeded-nodes.md
+	work-orders/E-16-browser-checks.md
+	work-orders/F-01-ledger-format-spec.md
+	work-orders/F-02-finding-record.md
+	work-orders/F-03-canonical-serde.md
+	work-orders/F-04-hash-compute.md
+	work-orders/F-05-prev-link.md
+	work-orders/F-06-append-operation.md
+	work-orders/F-07-chain-verify.md
+	work-orders/F-08-detect-modified.md
+	work-orders/F-09-detect-missing.md
+	work-orders/F-10-detect-reordered.md
+	work-orders/F-11-valid-chain-test.md
+	work-orders/F-12-tampered-chain-test.md
+	work-orders/F-13-malformed-test.md
+	work-orders/F-14-concurrent-append.md
+	work-orders/F-15-hashchain-limits-doc.md
+	work-orders/G-01-groq-inspect.md
+	work-orders/G-02-groq-creds-check.md
+	work-orders/G-03-groq-models-list.md
+	work-orders/G-04-groq-model-select.md
+	work-orders/G-05-model-selection-evidence.md
+	work-orders/G-06-hypothesis-trait.md
+	work-orders/G-07-brief-trait.md
+	work-orders/G-08-ai-stub.md
+	work-orders/G-09-stub-no-creds.md
+	work-orders/G-10-stub-no-network.md
+	work-orders/G-11-groq-adapter.md
+	work-orders/G-12-groq-response-validate.md
+	work-orders/G-13-size-bounds.md
+	work-orders/G-14-timeout-ratelimit.md
+	work-orders/G-15-no-silent-fallback.md
+	work-orders/G-16-untrusted-input.md
+	work-orders/G-17-no-direct-mutation.md
+	work-orders/G-18-groq-smoke-test.md
+	work-orders/G-19-provider-state.md
+	work-orders/H-01-acceptance-demo.md
+	work-orders/H-02-founder-leverage.md
+	work-orders/H-03-human-failure.md
+	work-orders/H-04-competitor-evidence.md
+	work-orders/H-05-board-artifact.md
+	work-orders/H-06-install-cli-docs.md
+	work-orders/H-07-schema-docs.md
+	work-orders/H-08-groq-policy-docs.md
+	work-orders/H-09-offline-security-docs.md
+	work-orders/H-10-fmt.md
+	work-orders/H-11-test-suite.md
+	work-orders/H-12-release-build.md
+	work-orders/H-13-clippy.md
+	work-orders/H-14-secret-dep-checks.md
+	work-orders/H-15-adversarial-fixtures.md
+	work-orders/H-16-receipt-signatures.md
+	work-orders/H-17-retest-head.md
+	work-orders/H-18-selective-staging.md
+	work-orders/H-19-commit-work.md
+	work-orders/H-20-git-verify.md
+	work-orders/H-21-completion-report.md
+	work-orders/INDEX.md
+	work-orders/manifest.json
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+## git diff --stat (HEAD)
+ src/board.rs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+## git diff --cached --stat
+
+## tracked files
+.gitignore
+Cargo.lock
+Cargo.toml
+RFC-001-organeyes.md
+orgmap.db.json
+src/analytics.rs
+src/board.rs
+src/finding_log.rs
+src/judge.rs
+src/main.rs
+src/model.rs
+src/query.rs
+src/store.rs
+work-orders/A/01-baseline-git-status.md
+work-orders/A/02-toolchain-verify.md
+work-orders/A/03-manifest-inspect.md
+work-orders/A/04-rfc-seed-verify.md
+work-orders/A/05-brief-lint-contract.md
+work-orders/A/06-receipt-signer-args.md
+work-orders/A/07-wave-done-verify.md
+work-orders/A/08-finding-chain-format.md
+work-orders/A/09-seed-schema-doc.md
+work-orders/A/10-node-id-type.md
+work-orders/A/11-edge-id-type.md
+work-orders/A/12-layer-enum.md
+work-orders/A/13-confidence-levels.md
+work-orders/A/14-relationship-vocab.md
+work-orders/A/15-source-schema.md
+work-orders/A/16-error-conventions.md
+work-orders/A/17-freeze-interfaces.md
+work-orders/A/18-known-answer-fixture.md
+work-orders/A/19-malformed-fixture.md
+work-orders/A/20-wo-manifest.md
+work-orders/B/01-node-type.md
+work-orders/B/02-edge-type.md
+work-orders/B/03-source-ref-type.md
+work-orders/B/04-confidence-type.md
+work-orders/B/05-layer-parser.md
+work-orders/B/06-relationship-parser.md
+work-orders/B/07-node-jsonl-parser.md
+work-orders/B/08-edge-jsonl-parser.md
+work-orders/B/09-line-number-errors.md
+work-orders/B/10-reject-dup-nodes.md
+work-orders/B/11-reject-dup-edges.md
+work-orders/B/12-reject-dangling-endpoints.md
+work-orders/B/13-reject-bad-confidence.md
+work-orders/B/14-reject-missing-sources.md
+work-orders/B/15-self-edge-behavior.md
+work-orders/B/16-dup-relationship-behavior.md
+work-orders/B/17-empty-graph-test.md
+work-orders/B/18-unicode-test.md
+work-orders/B/19-deterministic-serialization.md
+work-orders/B/20-agency-graph-fixture.md
+work-orders/C/01-adjacency-index.md
+work-orders/C/02-traversal-semantics.md
+work-orders/C/03-bfs-reachability.md
+work-orders/C/04-shortest-path.md
+work-orders/C/05-unreachable-test.md
+work-orders/C/06-tie-breaking-test.md
+work-orders/C/07-neighborhoods.md
+work-orders/C/08-betweenness.md
+work-orders/C/09-centrality-normalization.md
+work-orders/C/10-centrality-known-values.md
+work-orders/C/11-articulation-projection.md
+work-orders/C/12-projection-doc.md
+work-orders/C/13-disconnected-test.md
+work-orders/C/14-isolated-test.md
+work-orders/C/15-hub-test.md
+work-orders/C/16-per-layer-failure.md
+work-orders/C/17-leverage-chains.md
+work-orders/C/18-blast-radius.md
+work-orders/C/19-benchmark.md
+work-orders/C/20-independent-verify.md
+work-orders/D/01-cli-root.md
+work-orders/D/02-ingest-cmd.md
+work-orders/D/03-query-cmd.md
+work-orders/D/04-layers-cmd.md
+work-orders/D/05-leverage-cmd.md
+work-orders/D/06-friction-cmd.md
+work-orders/D/07-path-cmd.md
+work-orders/D/08-gaps-cmd.md
+work-orders/D/09-chains-cmd.md
+work-orders/D/10-board-cmd-iface.md
+work-orders/D/11-brief-cmd-iface.md
+work-orders/D/12-log-cmd-iface.md
+work-orders/D/13-log-verify-cmd.md
+work-orders/D/14-jsonl-output-schema.md
+work-orders/D/15-pretty-output.md
+work-orders/D/16-exit-code-contract.md
+work-orders/D/17-golden-output-tests.md
+work-orders/D/18-ambiguous-names-test.md
+work-orders/D/19-gap-count-reconcile.md
+work-orders/D/20-competitor-path-verify.md
+work-orders/E/01-board-serialization.md
+work-orders/E/02-embed-safely.md
+work-orders/E/03-layer-colors.md
+work-orders/E/04-render-nodes.md
+work-orders/E/05-render-relationships.md
+work-orders/E/06-pan-zoom.md
+work-orders/E/07-node-selection.md
+work-orders/E/08-relationship-inspection.md
+work-orders/E/09-entity-search.md
+work-orders/E/10-layer-filters.md
+work-orders/E/11-provenance-display.md
+work-orders/E/12-escape-hostile-labels.md
+work-orders/E/13-zero-external-assets.md
+work-orders/E/14-empty-large-test.md
+work-orders/E/15-seeded-nodes-verify.md
+work-orders/E/16-console-network-checks.md
+work-orders/F/01-ledger-format-spec.md
+work-orders/F/02-finding-record.md
+work-orders/F/03-canonical-serialization.md
+work-orders/F/04-hash-computation.md
+work-orders/F/05-prev-link.md
+work-orders/F/06-append-op.md
+work-orders/F/07-chain-verification.md
+work-orders/F/08-detect-modified.md
+work-orders/F/09-detect-missing.md
+work-orders/F/10-detect-reordered.md
+work-orders/F/11-three-record-test.md
+work-orders/F/12-tampered-chain-test.md
+work-orders/F/13-malformed-test.md
+work-orders/F/14-concurrent-append.md
+work-orders/F/15-chain-limits-doc.md
+work-orders/G/01-groq-integration-inspect.md
+work-orders/G/02-groq-credentials-inspect.md
+work-orders/G/03-groq-models-list.md
+work-orders/G/04-groq-model-select.md
+work-orders/G/05-model-selection-evidence.md
+work-orders/G/06-hypothesis-trait.md
+work-orders/G/07-brief-trait.md
+work-orders/G/08-deterministic-stub.md
+work-orders/G/09-stub-no-creds-test.md
+work-orders/G/10-stub-no-network-proof.md
+work-orders/G/11-groq-adapter.md
+work-orders/G/12-response-schema-validation.md
+work-orders/G/13-size-bounds.md
+work-orders/G/14-timeout-ratelimit.md
+work-orders/G/15-no-silent-fallback.md
+work-orders/G/16-untrusted-input.md
+work-orders/G/17-no-fact-mutation.md
+work-orders/G/18-groq-smoke-test.md
+work-orders/G/19-provider-verification-state.md
+work-orders/H/01-acceptance-demo.md
+work-orders/H/02-founder-chain-evidence.md
+work-orders/H/03-human-spof-evidence.md
+work-orders/H/04-competitor-path-evidence.md
+work-orders/H/05-board-artifact.md
+work-orders/H/06-install-docs.md
+work-orders/H/07-schema-docs.md
+work-orders/H/08-groq-policy-docs.md
+work-orders/H/09-offline-docs.md
+work-orders/H/10-run-formatter.md
+work-orders/H/11-full-test-suite.md
+work-orders/H/12-release-build.md
+work-orders/H/13-clippy-deny.md
+work-orders/H/14-secret-dep-checks.md
+work-orders/H/15-adversarial-fixtures.md
+work-orders/H/16-receipt-signature-verify.md
+work-orders/H/17-retest-integrated.md
+work-orders/H/18-selective-staging-review.md
+work-orders/H/19-commit-work.md
+work-orders/H/20-git-status-verify.md
+work-orders/H/21-completion-report.md
+work-orders/MANIFEST.md

@@ -1,0 +1,34 @@
+# known-answer.jsonl — OrganEyes known-answer graph fixture (work order A-18).
+# Convention: lines starting with '#' are annotations, NOT records (same as
+# tests/fixtures/malformed.jsonl). A test harness strips them before ingest.
+# Node lines carry "id"; edge lines carry "from"/"to". Node records match the
+# store::ingest RawNode schema (id, type, label, attrs); id prefixes match
+# their declared type per docs/contracts/ids.md.
+#
+# GRAPH (7 nodes, 8 directed edges). A funnel: sources company:a and
+# company:g feed through company:b, which splits across the symmetric pair
+# company:c / company:d, rejoining at company:e, then to sink company:f.
+# Designed so betweenness has a strict ranking with one tie (c == d),
+# articulation points are exactly {b, e}, and BFS tie-breaking is exercised
+# (b's out-edges c < d; a's out-edges b < g).
+#
+# Hand-computed answers live in tests/fixtures/known-answer.answers
+# (verified against src/analytics.rs semantics: Brandes directed unweighted
+# betweenness, Tarjan on the undirected skeleton, BFS directed with
+# out-edges sorted by `to` ascending). C-10/C-20 verify against those values.
+
+{"id":"company:a","type":"company","label":"Alpha Holdings","attrs":{}}
+{"id":"company:b","type":"company","label":"Beta Intermediary","attrs":{}}
+{"id":"company:c","type":"company","label":"Gamma North","attrs":{}}
+{"id":"company:d","type":"company","label":"Delta South","attrs":{}}
+{"id":"company:e","type":"company","label":"Epsilon Merge","attrs":{}}
+{"id":"company:f","type":"company","label":"Zeta Sink","attrs":{}}
+{"id":"company:g","type":"company","label":"Eta Feeder","attrs":{}}
+{"from":"company:a","to":"company:b","rel":"owns","sources":[{"report_path":"fixtures/edge.md","claim_ref":"fixtures#E-001","retrieved_at":"2026-10-10"}],"attrs":{"source":"fixture","confidence":"confirmed"}}
+{"from":"company:a","to":"company:g","rel":"owns","sources":[{"report_path":"fixtures/edge.md","claim_ref":"fixtures#E-001","retrieved_at":"2026-10-10"}],"attrs":{"source":"fixture","confidence":"confirmed"}}
+{"from":"company:b","to":"company:c","rel":"operates","sources":[{"report_path":"fixtures/edge.md","claim_ref":"fixtures#E-001","retrieved_at":"2026-10-10"}],"attrs":{"source":"fixture","confidence":"confirmed"}}
+{"from":"company:b","to":"company:d","rel":"operates","sources":[{"report_path":"fixtures/edge.md","claim_ref":"fixtures#E-001","retrieved_at":"2026-10-10"}],"attrs":{"source":"fixture","confidence":"confirmed"}}
+{"from":"company:c","to":"company:e","rel":"offers","sources":[{"report_path":"fixtures/edge.md","claim_ref":"fixtures#E-001","retrieved_at":"2026-10-10"}],"attrs":{"source":"fixture","confidence":"confirmed"}}
+{"from":"company:d","to":"company:e","rel":"offers","sources":[{"report_path":"fixtures/edge.md","claim_ref":"fixtures#E-001","retrieved_at":"2026-10-10"}],"attrs":{"source":"fixture","confidence":"confirmed"}}
+{"from":"company:e","to":"company:f","rel":"owns","sources":[{"report_path":"fixtures/edge.md","claim_ref":"fixtures#E-001","retrieved_at":"2026-10-10"}],"attrs":{"source":"fixture","confidence":"confirmed"}}
+{"from":"company:g","to":"company:b","rel":"affiliated_with","sources":[{"report_path":"fixtures/edge.md","claim_ref":"fixtures#E-001","retrieved_at":"2026-10-10"}],"attrs":{"source":"fixture","confidence":"confirmed"}}
